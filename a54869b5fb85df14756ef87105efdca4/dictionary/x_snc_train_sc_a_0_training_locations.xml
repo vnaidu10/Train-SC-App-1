@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="b7e3cb46fb81d354756ef87105efdce2" label="Training locations" max_length="40" name="x_snc_train_sc_a_0_training_locations" type="collection">
+        <element label="Address" max_length="100" name="address" type="string"/>
+        <element label="Location" max_length="100" name="location" type="string"/>
+    </element>
+</database>
