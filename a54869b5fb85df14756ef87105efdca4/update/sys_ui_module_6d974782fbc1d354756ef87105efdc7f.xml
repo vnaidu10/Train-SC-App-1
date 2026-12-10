@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_module">
+    <sys_ui_module action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <application display_value="Training location 3">99974782fbc1d354756ef87105efdc7b</application>
+        <filter/>
+        <name>Training location 3s</name>
+        <order/>
+        <path/>
+        <path_relative_to_root>false</path_relative_to_root>
+        <roles>x_snc_train_sc_a_0.training_location_3_user</roles>
+        <sys_class_name>sys_ui_module</sys_class_name>
+        <sys_created_by>angel.tuter</sys_created_by>
+        <sys_created_on>2026-12-10 22:06:05</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>6d974782fbc1d354756ef87105efdc7f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Training location 3s</sys_name>
+        <sys_package display_value="Train SC App 1" source="x_snc_train_sc_a_0">a54869b5fb85df14756ef87105efdca4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Train SC App 1">a54869b5fb85df14756ef87105efdca4</sys_scope>
+        <sys_update_name>sys_ui_module_6d974782fbc1d354756ef87105efdc7f</sys_update_name>
+        <sys_updated_by>angel.tuter</sys_updated_by>
+        <sys_updated_on>2026-12-10 22:06:05</sys_updated_on>
+        <table>x_snc_train_sc_a_0_training_location_3</table>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+    </sys_ui_module>
+</record_update>
